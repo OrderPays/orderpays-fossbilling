@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "type": "payment-gateway",
+  "id": "orderpays",
+  "name": "OrderPays - Crypto Payment Gateway",
+  "version": "1.0.0",
+  "description": "Clients pay their invoices in crypto without leaving your site. The invoice is marked paid by itself, and the money is sent to your own wallet automatically.",
+  "author": {
+    "name": "OrderPays",
+    "url": "https://orderpays.com/"
+  },
+  "license": "GPL-2.0-or-later",
+  "homepage_url": "https://orderpays.com/",
+  "requires": {
+    "fossbilling": ">=0.7.0",
+    "php": ">=8.2"
+  }
+}
